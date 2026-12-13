@@ -141,9 +141,9 @@
   },
   {
     "id": "usersearch",
-    "name": "UserSearch.org",
-    "url": "https://usersearch.org",
-    "description": "Search for a username across 2,000+ social networks and websites.",
+    "name": "UserSearch",
+    "url": "https://usersearch.com/",
+    "description": "Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.",
     "categories": ["social", "people"],
     "labels": [],
     "freeTier": true,
